@@ -2,7 +2,7 @@ import { Link, useParams } from 'react-router-dom';
 import { ArrowLeft, ArrowUpRight } from 'lucide-react';
 import { useCompany } from '../../../context/CompanyContext';
 import { usePageMeta } from '../../../hooks/usePageMeta';
-import Blocks, { VtMarkdown, ImagePlaceholder } from './Blocks';
+import Blocks, { VtMarkdown } from './Blocks';
 import { formatDomain, resolveMedia } from './media';
 import Loader from './Loader';
 
@@ -92,65 +92,34 @@ export default function WorkItem() {
         </dl>
       </header>
 
-      <figure className="vt-article__hero">
-        <div className="vt-frame vt-frame--large">
-          <div className="vt-frame__bar">
-            <span className="vt-frame__dots" aria-hidden="true">
-              <i />
-              <i />
-              <i />
-            </span>
-            <span className="vt-frame__url">{domain || project.title}</span>
-          </div>
-          {hero ? (
+      {hero && (
+        <figure className="vt-article__hero">
+          <div className="vt-frame vt-frame--large">
+            <div className="vt-frame__bar">
+              <span className="vt-frame__dots" aria-hidden="true">
+                <i />
+                <i />
+                <i />
+              </span>
+              <span className="vt-frame__url">{domain || project.title}</span>
+            </div>
             <div className="vt-frame__hero-img">
               <img src={hero} alt={`${project.title} website`} loading="eager" />
             </div>
-          ) : (
-            <div className="vt-frame__empty">
-              <ImagePlaceholder note={`Cover image for ${project.title}`} />
-            </div>
-          )}
-        </div>
-      </figure>
+          </div>
+        </figure>
+      )}
 
       {hasBlocks ? (
         <Blocks blocks={project.content_blocks!} resolveImage={resolveMedia} />
-      ) : project.content ? (
+      ) : project.description ? (
         <div className="vt-prose">
-          <VtMarkdown text={project.content} />
+          <section>
+            <h2>About the website</h2>
+            <VtMarkdown text={project.description} />
+          </section>
         </div>
-      ) : (
-        <div className="vt-prose">
-          {project.description && (
-            <section>
-              <h2>About the website</h2>
-              <VtMarkdown text={project.description} />
-            </section>
-          )}
-
-          {project.challenge_text && (
-            <section>
-              <h2>{project.challenge || 'The challenge'}</h2>
-              <VtMarkdown text={project.challenge_text} />
-            </section>
-          )}
-
-          {project.solution_text && (
-            <section>
-              <h2>{project.solution || 'The solution'}</h2>
-              <VtMarkdown text={project.solution_text} />
-            </section>
-          )}
-
-          {project.result_text && (
-            <section>
-              <h2>{project.result || 'The result'}</h2>
-              <VtMarkdown text={project.result_text} />
-            </section>
-          )}
-        </div>
-      )}
+      ) : null}
     </article>
   );
 }

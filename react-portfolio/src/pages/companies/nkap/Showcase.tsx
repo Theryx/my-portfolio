@@ -148,7 +148,7 @@ export default function Showcase({
                   <p className="vt-card__desc">{project.tagline || project.description}</p>
                   <div className="vt-card__actions">
                     <Link to={`${base}/work/${project.id}`} className="vt-link-muted">
-                      Case study <ArrowRight size={14} aria-hidden="true" />
+                      Overview <ArrowRight size={14} aria-hidden="true" />
                     </Link>
                     {project.site && (
                       <a

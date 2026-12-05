@@ -37,7 +37,7 @@ const company = {
     'A curated directory of ten websites and web applications I have designed across clean energy, fintech, e-commerce, non-profit research, and daily operations. Explore every preview below or visit each live site directly.',
   philosophy_title: 'Clear structure first, visual restraint second.',
   philosophy_text:
-    'Every website starts with what a visitor needs to understand or do in the first ten seconds. I organize the pages around real customer questions, design for mobile and low-bandwidth connections, and keep the interface focused so the product or service stands out.',
+    'Every website starts with what a visitor needs to understand or do in the first ten seconds. I organize the pages around real customer questions, design for mobile and everyday connections, and keep the interface focused so the product or service stands out.',
   intro_expanded_text:
     'Over the past several years I have designed public websites, online stores, and interactive web applications for companies, foundations, and independent products in Cameroon and France. I work in both English and French.',
   badges: ['Web Design', 'E-commerce', 'Web Applications', 'Bilingual EN / FR'],
@@ -59,13 +59,11 @@ const company = {
     ],
     skills: [
       'Responsive website design',
-      'E-commerce storefronts & checkout flows',
-      'Interactive web applications & dashboards',
-      'Information architecture & copy structure',
-      'Design systems & reusable UI libraries',
-      'Low-bandwidth & mobile-first optimization',
-      'Bilingual interfaces (English & French)',
-      'Brand identity & visual direction',
+      'E-commerce storefronts & checkout',
+      'Interactive web applications',
+      'Page structure & clear copy',
+      'Mobile-first layouts',
+      'Bilingual websites (English & French)',
     ],
     certifications: [
       { name: 'Google Project Management Certificate', meta: 'Completed Nov 2026' },
@@ -77,17 +75,17 @@ const company = {
       {
         question: 'What types of websites do you design?',
         answer:
-          'Corporate and institutional websites, e-commerce storefronts with local payment and WhatsApp workflows, and interactive web applications such as dashboards, portals, and job boards.',
+          'Company and organization websites, online stores with local payment and WhatsApp ordering, and web applications such as dashboards, portals, and job boards.',
       },
       {
-        question: 'Do you design for both English and French audiences?',
+        question: 'Do you design websites in both English and French?',
         answer:
           'Yes. Most of the websites in this showcase serve bilingual or French-speaking audiences across Cameroon, Central Africa, and France.',
       },
       {
-        question: 'Can you handle both design and implementation?',
+        question: 'Can I visit the live websites?',
         answer:
-          'I design complete responsive systems in Figma and also ship production front-end web applications directly when needed.',
+          'Yes. Every project card and detail page includes a direct link to open the live website.',
       },
     ],
   },
@@ -154,10 +152,20 @@ const links = [
       title: 'Chari Energies',
       tag: 'E-commerce',
       period: '2026',
+      location: 'Douala, Cameroon',
       site: 'https://www.charienergies.com',
       image: 'charienergies-home.png',
       tagline:
         'Solar-hybrid backup power showcase, residential Power Box pre-order flow, and solar equipment online store for Cameroon.',
+      description:
+        'Chari Energies presents solar-hybrid backup power systems (Power Box and Up Power) and solar equipment for homes, businesses, and rural communities in Cameroon. The website combines product pages for residential, commercial, and community energy installations with an online shop and a guided Power Box pre-order reservation flow.',
+      content_blocks: [
+        {
+          type: 'intro',
+          heading: 'About the website',
+          text: 'Designed to help homeowners, businesses, and rural communities understand Chari Energies backup power systems at a glance. Visitors can explore residential Power Box units, request a commercial energy audit, reserve a unit online, or browse solar panels, air conditioners, and lighting in the shop.',
+        },
+      ],
     },
   },
   {
@@ -167,10 +175,20 @@ const links = [
       title: 'PaySika',
       tag: 'Business & NGO',
       period: '2021 - 2026',
+      location: 'Douala, Cameroon',
       site: 'https://www.paysika.co',
       image: 'PaySika website.PNG',
       tagline:
-        'Public website and digital banking platform for a Central African neobank offering mobile accounts and prepaid Visa cards.',
+        'Public website for a Central African neobank offering mobile accounts and prepaid Visa cards.',
+      description:
+        'The PaySika website introduces mobile accounts, virtual and physical Visa cards, and everyday digital payments for customers across Cameroon and Central Africa. Pages are organized around clear product explanations, card features, fees, and quick links to download the app.',
+      content_blocks: [
+        {
+          type: 'intro',
+          heading: 'About the website',
+          text: 'Built as the public storefront for PaySika, helping first-time and everyday card users understand how to open an account, order a Visa card, top up with mobile money, and pay online safely.',
+        },
+      ],
     },
   },
   {
@@ -180,10 +198,46 @@ const links = [
       title: 'Lovingtech.shop',
       tag: 'E-commerce',
       period: '2026',
+      location: 'Douala, Cameroon',
       site: 'https://lovingtech.shop/',
       image: 'lovingtech-storefront.png',
       tagline:
-        'Bilingual online store for tech gadgets in Cameroon with payment-on-delivery checkout, self-serve order tracking, and WhatsApp support.',
+        'Bilingual online store for tech gadgets in Cameroon with payment-on-delivery checkout and self-serve order tracking.',
+      description:
+        'Lovingtech.shop is an online tech accessories store tailored to how shoppers in Cameroon buy online. Customers can browse products, choose online payment or payment on delivery in the cart and checkout, and check live order status using an order code directly on the site.',
+      content_blocks: [
+        {
+          type: 'intro',
+          heading: 'About the website',
+          text: 'An e-commerce storefront designed for fast browsing and clear purchasing, with straightforward cart and checkout steps, payment-on-delivery options, and built-in order tracking.',
+        },
+        {
+          type: 'gallery',
+          heading: 'Website screens',
+          items: [
+            {
+              image: 'lovingtech-cart.png',
+              title: 'Cart drawer',
+              description: 'Clear item summary with delivery options and payment-on-delivery choice.',
+            },
+            {
+              image: 'lovingtech-checkout.png',
+              title: 'Checkout page',
+              description: 'Simple contact details and delivery or pickup selection.',
+            },
+            {
+              image: 'lovingtech-order-confirmation.png',
+              title: 'Order confirmation',
+              description: 'Immediate summary with order reference number after placing an order.',
+            },
+            {
+              image: 'lovingtech-track-lookup.png',
+              title: 'Order tracking lookup',
+              description: 'Customers enter their order code to check delivery status anytime.',
+            },
+          ],
+        },
+      ],
     },
   },
   {
@@ -193,10 +247,31 @@ const links = [
       title: 'GUEEMSHOME',
       tag: 'E-commerce',
       period: '2022',
+      location: 'Paris, France',
       site: 'https://gueemshome.com/pages/nos-parfums',
       image: 'gueemshome_hero.jpg',
       tagline:
-        'E-commerce storefront for a Paris-based artisanal home-fragrance house featuring plant-based candles, room perfumes, and gift sets.',
+        'Online storefront for a Paris-based artisanal home-fragrance house featuring candles, room perfumes, and gift sets.',
+      description:
+        'GUEEMSHOME is an e-commerce website for a French artisanal home-fragrance house offering plant-based rechargeable candles, room sprays, and curated gift boxes. The site highlights scent notes, collections, and product photography in a calm, editorial shopping layout.',
+      content_blocks: [
+        {
+          type: 'intro',
+          heading: 'About the website',
+          text: 'An editorial online store built around fragrance discovery, letting visitors browse by collection or scent note and shop candles, room perfumes, and gift sets effortlessly.',
+        },
+        {
+          type: 'gallery',
+          heading: 'Website navigation',
+          items: [
+            {
+              image: 'website-nav.jpg',
+              title: 'Storefront navigation and collections',
+              description: 'Clean top navigation guiding visitors directly to fragrances, candles, and gift sets.',
+            },
+          ],
+        },
+      ],
     },
   },
   {
@@ -206,10 +281,20 @@ const links = [
       title: 'GEFONA Digital Foundation',
       tag: 'Business & NGO',
       period: '2022 - Present',
+      location: 'Yaounde, Cameroon',
       site: 'https://www.gefona.org/',
       image: 'website-redesign-figma.png',
       tagline:
-        'Institutional website and research publication portal for an independent non-profit focused on digital policy, the digital economy, and cybersecurity.',
+        'Institutional website and research publication portal for an independent non-profit focused on digital policy and cybersecurity.',
+      description:
+        'The GEFONA Digital Foundation website serves as the public home for an independent non-profit based in Yaounde publishing research on digital technology, the digital economy, and cybersecurity. The site organizes programs, publications, news, and partnership information cleanly across desktop, tablet, and mobile.',
+      content_blocks: [
+        {
+          type: 'intro',
+          heading: 'About the website',
+          text: 'A modern institutional website built to make policy research, foundation initiatives, and public reports easy to browse and read across desktop and mobile devices.',
+        },
+      ],
     },
   },
   {
@@ -219,10 +304,20 @@ const links = [
       title: 'Matanga Agency',
       tag: 'Business & NGO',
       period: '2022 - 2024',
+      location: 'Cameroon',
       site: 'https://matangaagency.com/fr/',
       image: 'Matanga agancy website.PNG',
       tagline:
-        'Digital agency website and portfolio showcase presenting web, mobile, and dashboard launches for local and international brands.',
+        'Digital agency website presenting services and client launches for local and international brands.',
+      description:
+        'The Matanga Agency website showcases the agency services, selected digital projects, and contact pathways for prospective clients in Cameroon and abroad.',
+      content_blocks: [
+        {
+          type: 'intro',
+          heading: 'About the website',
+          text: 'A French-language agency showcase highlighting digital design and development services alongside featured client work and direct project inquiries.',
+        },
+      ],
     },
   },
   {
@@ -232,10 +327,46 @@ const links = [
       title: 'Louci',
       tag: 'Web Apps',
       period: '2026',
+      location: 'Cameroon',
       site: 'https://finance-os-one-eosin.vercel.app',
       image: 'louci-dashboard.png',
       tagline:
-        'Personal finance web app in XAF that unifies cash, mobile money, and bank accounts with 7-, 30-, and 90-day safe-to-spend forecasts.',
+        'Personal finance web app in XAF that brings cash, mobile money, and bank accounts together with safe-to-spend forecasts.',
+      description:
+        'Louci is a personal finance web app built around everyday money management in XAF. It brings balances from cash, mobile money, and bank accounts into one dashboard and forecasts what is safe to spend over the next 7, 30, and 90 days.',
+      content_blocks: [
+        {
+          type: 'intro',
+          heading: 'About the web app',
+          text: 'A clean web application for tracking accounts, transactions, savings goals, and upcoming bills in one place, answering one practical question: how much is safe to spend today.',
+        },
+        {
+          type: 'gallery',
+          heading: 'Website screens',
+          items: [
+            {
+              image: 'louci-accounts.png',
+              title: 'Accounts overview',
+              description: 'Cash, mobile money, and bank balances organized in one view.',
+            },
+            {
+              image: 'louci-cash-flow.png',
+              title: 'Cash flow forecast',
+              description: 'Upcoming income and expenses projected across 7, 30, and 90 days.',
+            },
+            {
+              image: 'louci-transactions.png',
+              title: 'Transactions log',
+              description: 'Searchable list of daily spending and income entries.',
+            },
+            {
+              image: 'louci-goals.png',
+              title: 'Savings goals',
+              description: 'Visual progress tracking for personal financial targets.',
+            },
+          ],
+        },
+      ],
     },
   },
   {
@@ -245,10 +376,41 @@ const links = [
       title: 'Cici',
       tag: 'Web Apps',
       period: '2026',
+      location: 'Cameroon',
       site: 'https://command-center-six-sooty.vercel.app',
       image: 'cici-01-plate.png',
       tagline:
-        'Personal operations command center web app that gathers tasks and alerts from connected finance, property, and e-commerce tools into one action stream.',
+        'Operations command center web app that gathers tasks and alerts from connected finance, property, and e-commerce tools into one action stream.',
+      description:
+        'Cici connects separate business and personal tools into a single daily workspace. Instead of switching between multiple dashboards, the main screen surfaces what needs attention right now and what to handle next.',
+      content_blocks: [
+        {
+          type: 'intro',
+          heading: 'About the web app',
+          text: 'A focused web dashboard that pulls urgent items, reminders, and follow-ups from connected finance, property, and store apps into one prioritized view.',
+        },
+        {
+          type: 'gallery',
+          heading: 'Website screens',
+          items: [
+            {
+              image: 'cici-02-task-open-in-app.png',
+              title: 'Task detail view',
+              description: 'Inspect an item and jump straight to its source app.',
+            },
+            {
+              image: 'cici-03-cici-suggestions.png',
+              title: 'Suggested next actions',
+              description: 'Clear recommendations queued for quick confirmation.',
+            },
+            {
+              image: 'cici-07-sources-connected-apps.png',
+              title: 'Connected sources',
+              description: 'Overview of linked applications feeding the daily stream.',
+            },
+          ],
+        },
+      ],
     },
   },
   {
@@ -258,10 +420,46 @@ const links = [
       title: 'Estate Manager',
       tag: 'Web Apps',
       period: '2026',
+      location: 'Cameroon',
       site: 'https://citetsap.vercel.app',
       image: 'estate-01-dashboard.png',
       tagline:
-        'Rental property management web app for tracking floors, rooms, tenants, rent payments, expenses, and arrears, with a shareable tenant portal.',
+        'Rental property management web app for tracking floors, rooms, tenants, rent payments, expenses, and arrears, with a tenant portal.',
+      description:
+        'Estate Manager is a French-language web app for landlords to manage buildings, rooms, tenants, rent payments, and property expenses in one place. It automatically tracks rent arrears and includes a shareable portal where tenants can check their own payment history.',
+      content_blocks: [
+        {
+          type: 'intro',
+          heading: 'About the web app',
+          text: 'Designed for straightforward rental management: landlords can see occupancy by floor, log payments and expenses, spot late rent immediately, and share a dedicated link with each tenant.',
+        },
+        {
+          type: 'gallery',
+          heading: 'Website screens',
+          items: [
+            {
+              image: 'estate-02-tenants-list.png',
+              title: 'Tenants directory',
+              description: 'Complete tenant list with room assignments and payment status.',
+            },
+            {
+              image: 'estate-05-payments.png',
+              title: 'Rent payments',
+              description: 'Monthly rent collection log and balance tracking.',
+            },
+            {
+              image: 'estate-07-floors-and-rooms.png',
+              title: 'Floors and rooms',
+              description: 'Building layout showing occupied and available units.',
+            },
+            {
+              image: 'estate-08-tenant-portal.png',
+              title: 'Tenant portal',
+              description: 'Dedicated link where tenants can view their rent status and receipts.',
+            },
+          ],
+        },
+      ],
     },
   },
   {
@@ -271,10 +469,20 @@ const links = [
       title: 'Jobsika',
       tag: 'Web Apps',
       period: '2022 - 2024',
+      location: 'Cameroon',
       site: 'https://jobsika.cm/',
       image: 'Screenshot of the UI of Jobsika.PNG',
       tagline:
-        'Open-source, low-bandwidth job board web application built with OSS Cameroon to connect Cameroonian job seekers with local opportunities.',
+        'Job board website connecting Cameroonian job seekers with local opportunities.',
+      description:
+        'Jobsika is a community-built job portal designed to help job seekers in Cameroon browse open roles quickly, even on slower mobile connections. The website focuses on clean job listings, simple category filters, and direct application links.',
+      content_blocks: [
+        {
+          type: 'intro',
+          heading: 'About the website',
+          text: 'A fast, mobile-friendly job board built for everyday browsing in Cameroon, keeping search, job details, and application steps clear and accessible on any screen.',
+        },
+      ],
     },
   },
 ];
@@ -284,7 +492,7 @@ for (const l of links) {
     INSERT INTO company_entries (company_id, entry_id, sort_order, override_content, override_metadata, is_visible)
     VALUES (
       ${companyData.id}, ${l.entry_id}, ${l.sort_order},
-      null,
+      '',
       ${JSON.stringify(cleanDeep(l.metadata))}::jsonb,
       true
     )

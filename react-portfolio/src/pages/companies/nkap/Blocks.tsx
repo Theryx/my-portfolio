@@ -36,15 +36,6 @@ function flatten(node: ReactNode): string {
   return flatten(el.props?.children);
 }
 
-export function ImagePlaceholder({ note }: { note: string }) {
-  return (
-    <div className="vt-placeholder" role="note">
-      <span className="vt-placeholder__tag">Preview pending</span>
-      <p className="vt-placeholder__note">{note}</p>
-    </div>
-  );
-}
-
 interface LightboxItem {
   src: string;
   caption?: string;
@@ -132,16 +123,12 @@ export function VtMarkdown({
       components={{
         img: ({ src, alt }) => {
           const resolved = resolveImage(decodeURIComponent(src || ''));
-          if (!resolved) return <ImagePlaceholder note={alt || 'Image'} />;
+          if (!resolved) return null;
           return <img src={resolved} alt={alt || ''} loading="lazy" />;
         },
         blockquote: ({ children }) => {
           if (/insert image here|image to add/i.test(flatten(children))) {
-            const note = flatten(children)
-              .replace(/insert image here:?/i, '')
-              .replace(/image to add:?/i, '')
-              .trim();
-            return <ImagePlaceholder note={note || 'Image'} />;
+            return null;
           }
           return <blockquote>{children}</blockquote>;
         },
@@ -205,13 +192,10 @@ export default function Blocks({
                   <div className="vt-gallery">
                     {block.items.map((item, j) => {
                       const src = resolveImage(item.image);
+                      if (!src) return null;
                       return (
                         <article className="vt-gallery__item" key={j}>
-                          {src ? (
-                            <Thumb src={src} caption={item.title || item.description} />
-                          ) : (
-                            <ImagePlaceholder note={item.title || item.description || 'Image'} />
-                          )}
+                          <Thumb src={src} caption={item.title || item.description} />
                           {(item.title || item.description) && (
                             <div className="vt-gallery__body">
                               {item.title && <h3>{item.title}</h3>}
@@ -237,11 +221,7 @@ export default function Blocks({
                   <div className="vt-photos">
                     {block.items.map((item, j) => {
                       const src = resolveImage(item.image);
-                      return src ? (
-                        <Thumb key={j} src={src} caption={item.caption} />
-                      ) : (
-                        <ImagePlaceholder key={j} note={item.caption || 'Photo'} />
-                      );
+                      return src ? <Thumb key={j} src={src} caption={item.caption} /> : null;
                     })}
                   </div>
                 </section>
@@ -259,10 +239,8 @@ export default function Blocks({
                       </footer>
                     )}
                   </blockquote>
-                  {block.image && (
-                    resolveImage(block.image)
-                      ? <img className="vt-quote__img" src={resolveImage(block.image)} alt={block.attribution || ''} loading="lazy" />
-                      : <ImagePlaceholder note={block.attribution || 'Portrait'} />
+                  {block.image && resolveImage(block.image) && (
+                    <img className="vt-quote__img" src={resolveImage(block.image)} alt={block.attribution || ''} loading="lazy" />
                   )}
                 </section>
               );
@@ -306,11 +284,7 @@ export default function Blocks({
                           <div className="vt-step__body">
                             <h3>{s.title}</h3>
                             {s.text && <p>{s.text}</p>}
-                            {s.image && (
-                              src
-                                ? <Thumb src={src} caption={s.title} />
-                                : <ImagePlaceholder note={s.title} />
-                            )}
+                            {s.image && src && <Thumb src={src} caption={s.title} />}
                           </div>
                         </li>
                       );
@@ -333,7 +307,7 @@ export default function Blocks({
                       const src = resolveImage(side.image);
                       return (
                         <figure className="vt-compare__side" key={j}>
-                          {src ? <Thumb src={src} caption={side.caption || side.label} /> : <ImagePlaceholder note={side.label} />}
+                          {src && <Thumb src={src} caption={side.caption || side.label} />}
                           <figcaption>
                             <strong>{side.label}</strong>
                             {side.caption && <span>{side.caption}</span>}
@@ -354,10 +328,12 @@ export default function Blocks({
                     <div className="vt-twocol__text vt-prose">
                       <VtMarkdown text={block.markdown} resolveImage={resolveImage} />
                     </div>
-                    <figure className="vt-twocol__media">
-                      {src ? <Thumb src={src} caption={block.caption || block.heading} /> : <ImagePlaceholder note={block.heading || 'Image'} />}
-                      {block.caption && <figcaption>{block.caption}</figcaption>}
-                    </figure>
+                    {src && (
+                      <figure className="vt-twocol__media">
+                        <Thumb src={src} caption={block.caption || block.heading} />
+                        {block.caption && <figcaption>{block.caption}</figcaption>}
+                      </figure>
+                    )}
                   </div>
                 </section>
               );
