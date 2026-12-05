@@ -505,6 +505,7 @@ import lovingtechOrderTracking from '../assets/img/lovingtech/lovingtech-order-t
 import lovingtechTrackLookup from '../assets/img/lovingtech/lovingtech-track-lookup.png';
 import lovingtechGozem from '../assets/img/lovingtech/lovingtech-gozem.jpg';
 import paysikaRecognition from '../assets/img/paysika/paysika-recognition.png';
+import chariEnergiesHome from '../assets/img/charienergies-home.png';
 // Case-study section images (referenced by filename from content blocks)
 import paysikaDesignRequirements from '../assets/img/paysika/paysika-design-requirements.png';
 import paysikaBrandGuide from '../assets/img/paysika/brand/brand-guide.png';
@@ -603,6 +604,7 @@ export const projectImageMap: Record<string, string> = {
   'gueemshome_logo.png': gueemshomeLogo,
   'gueemshome_hero.jpg': gueemshomeHero,
   'gefona_logo.png': gefonaLogo,
+  'charienergies-home.png': chariEnergiesHome,
   // Recognition / team photos, referenceable by filename from content blocks
   'paysika-recognition.png': paysikaRecognition,
   'Me discussion with my collegue.jfif': shomiColleague,

@@ -45,6 +45,16 @@ export const companySites: Record<string, CompanySiteModule> = {
     Writing: lazy(() => import('./mtn-cameroon/Writing')),
     WritingItem: lazy(() => import('./mtn-cameroon/WritingItem')),
   },
+  nkap: {
+    Site: lazy(() => import('./nkap/Site')),
+    Loader: lazy(() => import('./nkap/Loader')),
+    Home: lazy(() => import('./nkap/Home')),
+    Work: lazy(() => import('./nkap/Work')),
+    WorkItem: lazy(() => import('./nkap/WorkItem')),
+    About: lazy(() => import('./nkap/About')),
+    Writing: lazy(() => import('./nkap/Writing')),
+    WritingItem: lazy(() => import('./nkap/WritingItem')),
+  },
   specimen: {
     Site: lazy(() => import('./specimen/Site')),
     Loader: lazy(() => import('./specimen/Loader')),
