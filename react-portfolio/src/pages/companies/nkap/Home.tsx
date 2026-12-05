@@ -4,7 +4,7 @@ import { useCompany } from '../../../context/CompanyContext';
 import Showcase from './Showcase';
 
 const FALLBACK_INTRO =
-  'A curated directory of ten websites and web applications I have designed across energy, fintech, e-commerce, non-profit research, and productivity. Browse every preview below or open any live link directly.';
+  'A curated directory of eleven websites and web applications I have designed across energy, construction, fintech, e-commerce, non-profit research, and productivity. Browse every preview below or open any live link directly.';
 
 export default function Home() {
   const { base, company, projects, loading } = useCompany();
@@ -24,7 +24,7 @@ export default function Home() {
           <dl className="vt-summary" aria-label="Exhibition summary">
             <div className="vt-summary__item">
               <dt>Websites</dt>
-              <dd>{visible.length || 10} live projects</dd>
+              <dd>{visible.length || 11} live projects</dd>
             </div>
             <div className="vt-summary__item">
               <dt>Timeline</dt>

@@ -29,12 +29,12 @@ const company = {
   role: 'Web & Product Design Showcase',
   job_url: null,
   job_description:
-    'Client website showcase presenting ten live websites and web applications designed across energy, fintech, e-commerce, non-profit research, and productivity.',
+    'Client website showcase presenting eleven live websites and web applications designed across energy, construction, fintech, e-commerce, non-profit research, and productivity.',
   layout: 'nkap-vitrine-v1',
   tagline: 'Websites and web applications designed for clarity, speed, and real-world use.',
   hero_title: 'Ndouken Theryx',
   hero_subtitle:
-    'A curated directory of ten websites and web applications I have designed across clean energy, fintech, e-commerce, non-profit research, and daily operations. Explore every preview below or visit each live site directly.',
+    'A curated directory of eleven websites and web applications I have designed across clean energy, construction, fintech, e-commerce, non-profit research, and daily operations. Explore every preview below or visit each live site directly.',
   philosophy_title: 'Clear structure first, visual restraint second.',
   philosophy_text:
     'Every website starts with what a visitor needs to understand or do in the first ten seconds. I organize the pages around real customer questions, design for mobile and everyday connections, and keep the interface focused so the product or service stands out.',
@@ -105,7 +105,7 @@ const company = {
   seo: {
     title: 'Ndouken Theryx | Selected Websites',
     description:
-      'Ten live websites and web applications designed across clean energy, fintech, e-commerce, non-profit research, and productivity.',
+      'Eleven live websites and web applications designed across clean energy, construction, fintech, e-commerce, non-profit research, and productivity.',
   },
 };
 
@@ -165,6 +165,27 @@ const links = [
           heading: 'About the website',
           text: 'Designed to help homeowners, businesses, and rural communities understand Chari Energies backup power systems at a glance. Visitors can explore residential Power Box units, request a commercial energy audit, reserve a unit online, or browse solar panels, air conditioners, and lighting in the shop.',
         },
+        {
+          type: 'gallery',
+          heading: 'Website screens',
+          items: [
+            {
+              image: 'nkap-chari-shop.png',
+              title: 'Online shop',
+              description: 'Solar equipment catalog featuring hybrid solar air conditioners, panels, lighting, and power banks.',
+            },
+            {
+              image: 'nkap-chari-preorder.png',
+              title: 'Power Box pre-order',
+              description: 'Guided reservation flow allowing residential customers to pre-order a Power Box online.',
+            },
+            {
+              image: 'nkap-chari-commercial.png',
+              title: 'Commercial and industrial solutions',
+              description: 'Dedicated section for businesses, clinics, hotels, and factories with an audit request.',
+            },
+          ],
+        },
       ],
     },
   },
@@ -177,7 +198,7 @@ const links = [
       period: '2021 - 2026',
       location: 'Douala, Cameroon',
       site: 'https://www.paysika.co',
-      image: 'PaySika website.PNG',
+      image: 'nkap-paysika-home.png',
       tagline:
         'Public website for a Central African neobank offering mobile accounts and prepaid Visa cards.',
       description:
@@ -188,12 +209,106 @@ const links = [
           heading: 'About the website',
           text: 'Built as the public storefront for PaySika, helping first-time and everyday card users understand how to open an account, order a Visa card, top up with mobile money, and pay online safely.',
         },
+        {
+          type: 'gallery',
+          heading: 'Website screens',
+          items: [
+            {
+              image: 'nkap-paysika-features.png',
+              title: 'Visa card and app features',
+              description: 'Product overview highlighting virtual and physical Visa cards and everyday mobile banking.',
+            },
+            {
+              image: 'PaySika website.PNG',
+              title: 'Earlier web landing view',
+              description: 'Previous generation public landing page introducing PaySika to Cameroonian users.',
+            },
+          ],
+        },
+      ],
+    },
+  },
+  {
+    entry_id: 'project:gefona_brand-designer',
+    sort_order: 2,
+    metadata: {
+      title: 'GEFONA Digital Foundation',
+      tag: 'Business & NGO',
+      period: '2022 - Present',
+      location: 'Yaounde, Cameroon',
+      site: 'https://www.gefona.org/',
+      image: 'nkap-gefona-home.png',
+      tagline:
+        'Institutional website and research publication portal for an independent non-profit focused on digital policy and cybersecurity.',
+      description:
+        'The GEFONA Digital Foundation website serves as the public home for an independent non-profit based in Yaounde publishing research on digital technology, the digital economy, and cybersecurity. The site organizes dispatches, reports, articles, and foundation programs cleanly across desktop and mobile.',
+      content_blocks: [
+        {
+          type: 'intro',
+          heading: 'About the website',
+          text: 'A modern editorial and research website built to make policy analysis, flagship reports, and digital economy publications easy to browse and read.',
+        },
+        {
+          type: 'gallery',
+          heading: 'Website screens',
+          items: [
+            {
+              image: 'nkap-gefona-publications.png',
+              title: 'Research and latest publications',
+              description: 'Homepage showcase highlighting original research and recent foundation publications.',
+            },
+            {
+              image: 'nkap-gefona-reports-page.png',
+              title: 'Research reports hub',
+              description: 'Dedicated reports page presenting flagship studies such as the SDEC report.',
+            },
+            {
+              image: 'nkap-gefona-articles-page.png',
+              title: 'Articles and analysis',
+              description: 'Filterable editorial archive covering digital policy, technology, and cybersecurity.',
+            },
+          ],
+        },
+      ],
+    },
+  },
+  {
+    entry_id: 'project:junctioner-construction',
+    sort_order: 3,
+    metadata: {
+      title: 'Junctioner Construction Engineering',
+      tag: 'Business & NGO',
+      period: '',
+      location: 'Cameroon',
+      site: 'https://www.junctioneren.com/fr',
+      image: 'nkap-junctioner-home.png',
+      tagline:
+        'Bilingual corporate website for a Cameroonian construction and engineering firm showcasing services, infrastructure projects, and direct inquiries.',
+      description:
+        'Junctioner Construction Engineering is a construction and engineering company in Cameroon specializing in project management, architectural design, infrastructure delivery, interior and exterior design, and smart homes. The bilingual website presents completed projects, core engineering services, and direct contact pathways.',
+      content_blocks: [
+        {
+          type: 'intro',
+          heading: 'About the website',
+          text: 'A bilingual French and English corporate website built to present Junctioner Construction Engineering services, showcase completed residential and agro-industrial projects, and let prospective clients get in touch directly.',
+        },
+        {
+          type: 'gallery',
+          heading: 'Website screens',
+          items: [
+            {
+              image: 'nkap-junctioner-services.png',
+              title: 'Services overview',
+              description: 'Construction management, architectural design, interior/exterior design, and smart home solutions.',
+            },
+          ],
+        },
       ],
     },
   },
   {
     entry_id: 'project:lovingtech-cx',
-    sort_order: 2,
+    sort_order: 4,
     metadata: {
       title: 'Lovingtech.shop',
       tag: 'E-commerce',
@@ -242,14 +357,14 @@ const links = [
   },
   {
     entry_id: 'project:gueemshome_brand-designer',
-    sort_order: 3,
+    sort_order: 5,
     metadata: {
       title: 'GUEEMSHOME',
       tag: 'E-commerce',
       period: '2022',
       location: 'Paris, France',
       site: 'https://gueemshome.com/pages/nos-parfums',
-      image: 'gueemshome_hero.jpg',
+      image: 'nkap-gueemshome-parfums.png',
       tagline:
         'Online storefront for a Paris-based artisanal home-fragrance house featuring candles, room perfumes, and gift sets.',
       description:
@@ -262,11 +377,16 @@ const links = [
         },
         {
           type: 'gallery',
-          heading: 'Website navigation',
+          heading: 'Website screens',
           items: [
             {
+              image: 'nkap-gueemshome-collection.png',
+              title: 'Fragrance collections',
+              description: 'Collection cards showcasing scent families and artisanal home perfumes.',
+            },
+            {
               image: 'website-nav.jpg',
-              title: 'Storefront navigation and collections',
+              title: 'Storefront navigation',
               description: 'Clean top navigation guiding visitors directly to fragrances, candles, and gift sets.',
             },
           ],
@@ -275,38 +395,15 @@ const links = [
     },
   },
   {
-    entry_id: 'project:gefona_brand-designer',
-    sort_order: 4,
-    metadata: {
-      title: 'GEFONA Digital Foundation',
-      tag: 'Business & NGO',
-      period: '2022 - Present',
-      location: 'Yaounde, Cameroon',
-      site: 'https://www.gefona.org/',
-      image: 'website-redesign-figma.png',
-      tagline:
-        'Institutional website and research publication portal for an independent non-profit focused on digital policy and cybersecurity.',
-      description:
-        'The GEFONA Digital Foundation website serves as the public home for an independent non-profit based in Yaounde publishing research on digital technology, the digital economy, and cybersecurity. The site organizes programs, publications, news, and partnership information cleanly across desktop, tablet, and mobile.',
-      content_blocks: [
-        {
-          type: 'intro',
-          heading: 'About the website',
-          text: 'A modern institutional website built to make policy research, foundation initiatives, and public reports easy to browse and read across desktop and mobile devices.',
-        },
-      ],
-    },
-  },
-  {
     entry_id: 'project:matanga_fintech',
-    sort_order: 5,
+    sort_order: 6,
     metadata: {
       title: 'Matanga Agency',
       tag: 'Business & NGO',
       period: '2022 - 2024',
       location: 'Cameroon',
       site: 'https://matangaagency.com/fr/',
-      image: 'Matanga agancy website.PNG',
+      image: 'nkap-matanga-home.png',
       tagline:
         'Digital agency website presenting services and client launches for local and international brands.',
       description:
@@ -317,12 +414,23 @@ const links = [
           heading: 'About the website',
           text: 'A French-language agency showcase highlighting digital design and development services alongside featured client work and direct project inquiries.',
         },
+        {
+          type: 'gallery',
+          heading: 'Website screens',
+          items: [
+            {
+              image: 'nkap-matanga-portfolio.png',
+              title: 'Selected client work',
+              description: 'Portfolio showcase presenting launched websites and digital products.',
+            },
+          ],
+        },
       ],
     },
   },
   {
     entry_id: 'project:louci-finance',
-    sort_order: 6,
+    sort_order: 7,
     metadata: {
       title: 'Louci',
       tag: 'Web Apps',
@@ -371,7 +479,7 @@ const links = [
   },
   {
     entry_id: 'project:cici-command-center',
-    sort_order: 7,
+    sort_order: 8,
     metadata: {
       title: 'Cici',
       tag: 'Web Apps',
@@ -415,7 +523,7 @@ const links = [
   },
   {
     entry_id: 'project:estate-manager',
-    sort_order: 8,
+    sort_order: 9,
     metadata: {
       title: 'Estate Manager',
       tag: 'Web Apps',
@@ -464,7 +572,7 @@ const links = [
   },
   {
     entry_id: 'project:jobsika_design-engineer',
-    sort_order: 9,
+    sort_order: 10,
     metadata: {
       title: 'Jobsika',
       tag: 'Web Apps',

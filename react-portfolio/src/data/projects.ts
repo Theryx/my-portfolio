@@ -506,6 +506,21 @@ import lovingtechTrackLookup from '../assets/img/lovingtech/lovingtech-track-loo
 import lovingtechGozem from '../assets/img/lovingtech/lovingtech-gozem.jpg';
 import paysikaRecognition from '../assets/img/paysika/paysika-recognition.png';
 import chariEnergiesHome from '../assets/img/charienergies-home.png';
+import nkapChariShop from '../assets/img/nkap/chari-shop.png';
+import nkapChariPreorder from '../assets/img/nkap/chari-preorder.png';
+import nkapChariCommercial from '../assets/img/nkap/chari-commercial.png';
+import nkapGefonaHome from '../assets/img/nkap/gefona-home.png';
+import nkapGefonaPublications from '../assets/img/nkap/gefona-publications.png';
+import nkapGefonaReportsPage from '../assets/img/nkap/gefona-reports-page.png';
+import nkapGefonaArticlesPage from '../assets/img/nkap/gefona-articles-page.png';
+import nkapPaysikaHome from '../assets/img/nkap/paysika-home.png';
+import nkapPaysikaFeatures from '../assets/img/nkap/paysika-features.png';
+import nkapMatangaHome from '../assets/img/nkap/matanga-home.png';
+import nkapMatangaPortfolio from '../assets/img/nkap/matanga-portfolio.png';
+import nkapGueemsParfums from '../assets/img/nkap/gueemshome-parfums.png';
+import nkapGueemsCollection from '../assets/img/nkap/gueemshome-collection.png';
+import nkapJunctionerHome from '../assets/img/nkap/junctioner-home.png';
+import nkapJunctionerServices from '../assets/img/nkap/junctioner-services.png';
 // Case-study section images (referenced by filename from content blocks)
 import paysikaDesignRequirements from '../assets/img/paysika/paysika-design-requirements.png';
 import paysikaBrandGuide from '../assets/img/paysika/brand/brand-guide.png';
@@ -605,6 +620,21 @@ export const projectImageMap: Record<string, string> = {
   'gueemshome_hero.jpg': gueemshomeHero,
   'gefona_logo.png': gefonaLogo,
   'charienergies-home.png': chariEnergiesHome,
+  'nkap-chari-shop.png': nkapChariShop,
+  'nkap-chari-preorder.png': nkapChariPreorder,
+  'nkap-chari-commercial.png': nkapChariCommercial,
+  'nkap-gefona-home.png': nkapGefonaHome,
+  'nkap-gefona-publications.png': nkapGefonaPublications,
+  'nkap-gefona-reports-page.png': nkapGefonaReportsPage,
+  'nkap-gefona-articles-page.png': nkapGefonaArticlesPage,
+  'nkap-paysika-home.png': nkapPaysikaHome,
+  'nkap-paysika-features.png': nkapPaysikaFeatures,
+  'nkap-matanga-home.png': nkapMatangaHome,
+  'nkap-matanga-portfolio.png': nkapMatangaPortfolio,
+  'nkap-gueemshome-parfums.png': nkapGueemsParfums,
+  'nkap-gueemshome-collection.png': nkapGueemsCollection,
+  'nkap-junctioner-home.png': nkapJunctionerHome,
+  'nkap-junctioner-services.png': nkapJunctionerServices,
   // Recognition / team photos, referenceable by filename from content blocks
   'paysika-recognition.png': paysikaRecognition,
   'Me discussion with my collegue.jfif': shomiColleague,
